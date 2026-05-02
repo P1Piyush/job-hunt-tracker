@@ -1,0 +1,11 @@
+{
+  "name": "job-hunt-tracker",
+  "version": "1.0.0",
+  "description": "MERN app to manage job applications and resume versions.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "P1Piyush",
+  "license": "MIT"
+}
